@@ -23,10 +23,10 @@ import uk.gov.hmrc.driverinspectionnotificationfrontend.views.helpers.NonStandar
 import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.helpers.get_help
 import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.layouts.{govukTwoThirdsLayout, main_layout_full_width_template}
 import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.{head, search, start}
-import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionStatusResults.required.templates.guidance_common_template
-import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionStatusResults.inspection_pending
-import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionStatusResults.required.{inspection_required_export, inspection_required_import}
-import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionStatusResults.cleared.{inspection_not_needed_export, inspection_not_needed_gb_to_ni, inspection_not_needed_import}
+import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionstatusresults.required.templates.guidance_common_template
+import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionstatusresults.inspection_pending
+import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionstatusresults.required.{inspection_required_export, inspection_required_import}
+import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionstatusresults.cleared.{inspection_not_needed_export, inspection_not_needed_gb_to_ni, inspection_not_needed_import}
 import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.templates.{nearest_sites_content_template, nearest_sites_header_template}
 import uk.gov.hmrc.govukfrontend.views.html.components.*
 import uk.gov.hmrc.govukfrontend.views.html.helpers.{GovukFormGroup, GovukHintAndErrorMessage, GovukLogo}

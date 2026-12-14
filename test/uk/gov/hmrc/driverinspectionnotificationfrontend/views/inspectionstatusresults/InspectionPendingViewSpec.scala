@@ -14,11 +14,11 @@
  * limitations under the License.
  */
 
-package uk.gov.hmrc.driverinspectionnotificationfrontend.views.inspectionStatusResults
+package uk.gov.hmrc.driverinspectionnotificationfrontend.views.inspectionstatusresults
 
 import play.api.i18n.DefaultLangs
 import uk.gov.hmrc.driverinspectionnotificationfrontend.views.ViewBehaviours
-import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionStatusResults.inspection_pending
+import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionstatusresults.inspection_pending
 import uk.gov.hmrc.play.language.LanguageUtils
 
 class InspectionPendingViewSpec extends ViewBehaviours {
