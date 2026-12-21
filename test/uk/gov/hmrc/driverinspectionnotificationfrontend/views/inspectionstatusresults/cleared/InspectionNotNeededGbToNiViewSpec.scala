@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package uk.gov.hmrc.driverinspectionnotificationfrontend.views.inspectionStatusResults.cleared
+package uk.gov.hmrc.driverinspectionnotificationfrontend.views.inspectionstatusresults.cleared
 
 import uk.gov.hmrc.driverinspectionnotificationfrontend.views.ViewBehaviours
 

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package uk.gov.hmrc.driverinspectionnotificationfrontend.views.inspectionStatusResults.required
+package uk.gov.hmrc.driverinspectionnotificationfrontend.views.inspectionstatusresults.required
 
 import org.jsoup.nodes.Document
 import uk.gov.hmrc.driverinspectionnotificationfrontend.models.Direction.UK_INBOUND

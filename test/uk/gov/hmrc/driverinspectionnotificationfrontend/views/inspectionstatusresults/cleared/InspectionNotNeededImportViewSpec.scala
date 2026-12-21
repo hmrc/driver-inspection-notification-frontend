@@ -14,18 +14,20 @@
  * limitations under the License.
  */
 
-package uk.gov.hmrc.driverinspectionnotificationfrontend.views.inspectionStatusResults.cleared
+package uk.gov.hmrc.driverinspectionnotificationfrontend.views.inspectionstatusresults.cleared
 
 import uk.gov.hmrc.driverinspectionnotificationfrontend.views.ViewBehaviours
 
-class InspectionNotNeededExportViewSpec extends ViewBehaviours {
+import java.time.LocalDate
 
-  "/search results inspection not needed export page" should {
+class InspectionNotNeededImportViewSpec extends ViewBehaviours {
 
-    val view = inspectionNotNeededExportView(None)
+  "/search results inspection not needed import page" should {
+
+    val view = inspectionNotNeededImportView(None)
     val doc  = view.asDocument
 
-    behave like normalPage("no_inspection_needed_page_export.title", section = None)(view)
+    behave like normalPage("no_inspection_needed_page_import.title", section = None)(view)
     behave like pageWithBackLink(view)
     behave like pageTechSupportLink(view)
     behave like pageFeedbackLink(view)
@@ -34,7 +36,7 @@ class InspectionNotNeededExportViewSpec extends ViewBehaviours {
 
       "and show content as expected" in {
 
-        val view = inspectionNotNeededExportView(None)
+        val view = inspectionNotNeededImportView(None)
         val doc  = view.asDocument
 
         val firstH2 = doc.getElementsByTag("h2").first()
@@ -51,8 +53,12 @@ class InspectionNotNeededExportViewSpec extends ViewBehaviours {
         )
 
         val inspectionHeading2 = doc.getElementsByTag("h3").get(1)
-        inspectionHeading2.text()                      should be("If you have no other controls to report for")
-        inspectionHeading2.nextElementSibling().text() should be("You can continue to your border location of departure.")
+        inspectionHeading2.text()                      should be("If you are ending a transit movement")
+        inspectionHeading2.nextElementSibling().text() should be("You must also present the goods at your nearest office of destination.")
+
+        val inspectionHeading3 = doc.getElementsByTag("h3").get(2)
+        inspectionHeading3.text()                      should be("If you have no other controls to report for")
+        inspectionHeading3.nextElementSibling().text() should be("You can continue from your border location of arrival, to your destination.")
 
         val searchLink = doc.getElementsByAttributeValue("href", "/search").first()
         searchLink.text() should be("Check another GMR")

@@ -30,10 +30,10 @@ import uk.gov.hmrc.driverinspectionnotificationfrontend.models.Direction.{GB_TO_
 import uk.gov.hmrc.driverinspectionnotificationfrontend.models.inspections.{InspectionStatus, ReportLocations}
 import uk.gov.hmrc.driverinspectionnotificationfrontend.models.referencedata.InspectionType.InspectionTypeWithLocations
 import uk.gov.hmrc.driverinspectionnotificationfrontend.models.referencedata.{Address, InspectionType, Location}
-import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionStatusResults.cleared.{inspection_not_needed_export, inspection_not_needed_gb_to_ni, inspection_not_needed_import}
-import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionStatusResults.inspection_pending
-import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionStatusResults.required.templates.guidance_common_template
-import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionStatusResults.required.{inspection_required_export, inspection_required_import}
+import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionstatusresults.cleared.{inspection_not_needed_export, inspection_not_needed_gb_to_ni, inspection_not_needed_import}
+import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionstatusresults.inspection_pending
+import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionstatusresults.required.templates.guidance_common_template
+import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.inspectionstatusresults.required.{inspection_required_export, inspection_required_import}
 import uk.gov.hmrc.driverinspectionnotificationfrontend.views.html.templates.*
 import uk.gov.hmrc.play.language.LanguageUtils
 
